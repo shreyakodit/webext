@@ -6,7 +6,7 @@
 ```bash
 npm run dev
 ```
-✅ App available at `http://localhost:5000`
+✅ App available at `http://localhost:8081`
 
 ## 📱 Install as Browser Extension
 
@@ -60,12 +60,12 @@ node build-extension.js
 ## Troubleshooting
 
 ### Extension Not Loading
-- Ensure the development server is running on `http://localhost:5000`
+- Ensure the development server is running on `http://localhost:8081`
 - Check browser console for errors
 - Reload the extension in browser settings
 
 ### API Errors
-- Verify the server is accessible at `http://localhost:5000/api/dashboard`
+- Verify the server is accessible at `http://localhost:8081/api/dashboard`
 - Check CORS settings if accessing from different domains
 
 ### Build Issues

@@ -28,7 +28,7 @@ npm install
 npm run dev
 ```
 
-The application will be available at `http://localhost:5000`
+The application will be available at `http://localhost:8081`
 
 ### Project Structure
 ```
