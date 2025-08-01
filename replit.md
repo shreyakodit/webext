@@ -63,6 +63,9 @@ Preferred communication style: Simple, everyday language.
 - **Date-fns**: Date manipulation and formatting utilities
 
 ### Browser Extension Integration
-- **Replit Development**: Custom Vite plugins for Replit environment
-- **Runtime Error Handling**: Development error overlay for debugging
-- **Asset Management**: Optimized bundling for extension deployment
+- **Extension Manifest**: Chrome/Firefox compatible manifest v3 configuration
+- **Popup Interface**: 360px fixed-width popup optimized for browser toolbar
+- **Background Service**: Notification handling and periodic fraud alert checking
+- **Build System**: Automated extension packaging with asset optimization
+- **Installation Process**: Developer mode installation for Chrome, Edge, and Firefox
+- **API Integration**: Local development server connection for real-time financial data
